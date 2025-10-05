@@ -1,0 +1,33 @@
+name: fall_example
+description: "Example application demonstrating Fall Core framework usage with AOP and dependency injection."
+
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none'
+
+version: 0.0.1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.7.2
+  fall_core_base: ^0.0.7
+  fall_core_main: ^0.0.7
+  logger: ^2.6.1
+  meta: ^1.15.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  fall_core_gen: ^0.0.7
+  # Linting
+  flutter_lints: ^5.0.0
+  # Build runner for development
+  build_runner: ^2.7.0
+
+# Flutter configuration
+flutter:
+  uses-material-design: true
